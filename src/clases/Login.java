@@ -9,5 +9,7 @@ package clases;
  * @author n04101
  */
 public class Login {
-    
+    private String user;
+    private String password;
 }
+    
